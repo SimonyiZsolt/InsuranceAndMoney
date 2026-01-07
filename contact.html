@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapcsolat</title>
+    <link rel="stylesheet" href="bootstrap/dist/css/bootstrap.min.css">
+    <script src="bootstrap/dist/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="bgimageSubpage">
+        <img src="img/hatterkep3.jpg" alt="">
+    </div>
+
+    <nav class="navbar navbar-expand-lg w-100" data-bs-theme="dark">
+        <div class="container-fluid">
+            <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Kezdőlap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Rólunk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Kapcsolat</a>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li> -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="startbannerSubpage">
+        <h1>KAPCSOLAT</h1>
+    </div>
+
+    <div class="container">
+        <div id="contactContainer">
+            <div class="contactRow">
+                <div class="contactHolder">
+                    <div class="contactTitle">Cím</div>
+                    <div class="contactDescription">6800 Hódmezővásárhely, Nemtudom utca 12, 4/1</div>
+                </div>
+
+                <div class="contactHolder">
+                    <div class="contactTitle">Telefon</div>
+                    <div class="contactDescription">06-30-123-4567</div>
+                </div>
+            </div>
+
+            <div class="contactRow">
+                <div class="contactHolder">
+                    <div class="contactTitle">Email</div>
+                    <div class="contactDescription">minta@insuranceandmoney.hu</div>
+                </div>
+
+                <div class="contactHolder">
+                    <div class="contactTitle">Facebook</div>
+                    <div class="contactDescription"><a
+                            href="https://www.facebook.com/profile.php?id=61565339395661">Facebook oldalunk</a></div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <h2 class="text-center mt-3">Írj nekünk</h2>
+        <form action="#">
+            <div class="row">
+                <div class="col-12 col-lg-6">
+                    <label class="form-label mt-3" for="name">Név</label>
+                    <input class="form-control bg-light border-dark-subtle" type="text" name="name" id="name" required>
+                </div>
+
+                <div class="col-12 col-lg-6">
+                    <label class="form-label mt-3" for="phone">Telefonszám</label>
+                    <input class="form-control bg-light border-dark-subtle" type="tel" name="phone" id="phone" required>
+                </div>
+
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <label class="form-label mt-3" for="email">E-mail cím</label>
+                    <input class="form-control bg-light border-dark-subtle" type="email" name="email" id="email"
+                        required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <label class="form-label mt-3" for="text">Miben segíthetünk?</label>
+                    <textarea class="form-control bg-light border-dark-subtle" name="text" id="text"></textarea>
+                </div>
+            </div>
+
+            <div class="row mt-2">
+                <div class="col-12">
+                    <div class="">
+                        <input class="form-check-input border-dark-subtle" type="checkbox" id="accept" required>
+                        <label class="form-check-label" for="accept">Elfogadom az</label><span class="text-primary"
+                            id="link" onclick="onLinkClick()">Adatvédelmi
+                            szabályzatot</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row justify-content-center mt-3">
+                <div class="col-12 col-lg-6 text-center">
+                    <button id="formButton" class="btn btn-dark form-control">Küldés</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+
+
+    <footer>
+        <p><span id="copy">&copy; </span>2026 Insurance And Money Kft.<br> Minden jog fenntartva</p>
+
+    </footer>
+
+    <dialog>
+        <div class="position-relative">
+            <h3>Adatvédelmi szabályzat</h3>
+            <div class="btn-close position-absolute end-0 top-0 p-0 h-100" onclick="closeModal()"></div>
+        </div>
+
+        <div id="gdpr" style="text-align: justify;">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas nec nunc eget lacus egestas egestas
+                sit
+                amet ac libero. Sed fringilla porta nulla. Praesent mattis ex eu convallis ornare. Etiam in elit
+                volutpat
+                orci accumsan aliquet. Sed sit amet diam neque. Nullam dictum leo tellus, ut scelerisque ipsum auctor
+                quis.
+                Proin eu enim volutpat, auctor lorem vel, facilisis magna. Integer odio risus, dignissim sit amet orci
+                nec,
+                mollis dictum sapien. Integer varius mauris felis, et tempor dolor tincidunt ut. Praesent porttitor
+                sapien
+                risus, eu tristique neque placerat eu. Praesent at molestie nibh. Vestibulum elit justo, ultricies eget
+                accumsan in, tempor non justo.
+            </p>
+
+            <p>
+                Morbi lacinia porttitor mauris in malesuada. Nunc at viverra ante. Duis volutpat augue a pharetra
+                consectetur. Suspendisse porttitor mattis dolor, sit amet pulvinar eros ornare eu. Pellentesque habitant
+                morbi tristique senectus et netus et malesuada fames ac turpis egestas. Phasellus a dui ornare, tempus
+                velit
+                at, auctor dolor. Donec nisi felis, hendrerit et ullamcorper quis, lacinia ac felis. Duis in
+                sollicitudin
+                tortor, at laoreet ipsum. Nullam aliquet sollicitudin libero a posuere. Cras lacinia dolor nisl, quis
+                iaculis est molestie facilisis. Integer faucibus lacus eget odio gravida tincidunt.
+            </p>
+
+
+            <p>
+                Nam dapibus mauris in placerat consectetur. Pellentesque scelerisque sapien vel luctus ultrices.
+                Pellentesque eleifend quam sit amet dui suscipit feugiat. Aliquam consectetur rutrum ante eget molestie.
+                Donec elementum rhoncus urna, quis dignissim eros molestie at. Pellentesque lobortis a ligula eget
+                sagittis.
+                Donec sed erat tincidunt, bibendum nulla eget, feugiat erat. Etiam viverra nunc est, fringilla vehicula
+                est
+                laoreet at. Phasellus vehicula erat in nulla volutpat maximus. Phasellus in iaculis arcu, quis laoreet
+                orci.
+                Aenean sit amet facilisis lacus. Pellentesque accumsan tempor mollis.
+            </p>
+
+            <p>
+                Aliquam varius bibendum est. Morbi nunc diam, condimentum sit amet diam sit amet, laoreet rhoncus magna.
+                Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Praesent
+                magna
+                neque, viverra sit amet ullamcorper elementum, semper in libero. Donec at dolor quis metus pulvinar
+                rhoncus.
+                Sed tempor turpis eu fermentum cursus. Nam interdum orci ut convallis scelerisque. Vivamus volutpat leo
+                non
+                bibendum vulputate. Ut vel nisi id nisi aliquet iaculis non nec mi. Integer rutrum turpis non libero
+                porta
+                euismod.
+            </p>
+
+            <p>
+                Sed gravida, orci vel consequat congue, magna turpis malesuada ligula, vel iaculis felis odio eu eros.
+                Sed
+                in vulputate velit. Integer tincidunt nibh quis dignissim consequat. Integer eget tincidunt nisi.
+                Vestibulum
+                elementum cursus neque nec aliquet. Morbi venenatis, tellus sit amet vestibulum porta, nibh ante
+                sagittis
+                eros, ac interdum nisl lectus id urna. Duis est eros, imperdiet eu suscipit a, malesuada sed dolor. Sed
+                sed
+                ante metus. Curabitur euismod arcu vestibulum, auctor enim at, laoreet mi. Donec felis est, rhoncus id
+                lectus vel, pulvinar varius tortor. In velit massa, vulputate at metus quis, tristique lobortis mi. Ut
+                vel
+                feugiat arcu, a viverra lectus. Suspendisse potenti.
+            </p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-6">
+                <button class="btn btn-dark w-100 mt-2" type="button" onclick="closeModal()">Bezár</button>
+            </div>
+
+        </div>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+
+</html>

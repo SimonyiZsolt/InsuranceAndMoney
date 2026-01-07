@@ -1,0 +1,431 @@
+@font-face {
+    font-family: GoogleSans;
+    src: url(font/GoogleSans-VariableFont_GRAD\,opsz\,wght.ttf);
+}
+*{
+    font-family: GoogleSans;
+}
+
+#bgimage{
+    position: fixed;
+    width: 100%;
+    z-index: -2;
+}
+
+#bgimage2{
+    position: sticky;
+    width: 100%;
+    height: 0px;
+    top: 0;
+    z-index: -1;
+}
+
+#bgimage img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+#bgimage2 img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+nav div a{
+    
+}
+
+nav button span{
+   
+}
+
+#startbanner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 70vh;
+    color: white;
+}
+
+h1, h3{
+    
+    text-align: center;
+}
+
+h1{
+    font-weight: 10;
+    font-size: 5rem;
+    margin-bottom: 30px;
+}
+
+h3{
+    font-size: 2rem;
+}
+
+.content{
+    top: 70vh;
+    width: 100%;
+    max-width: 100%;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+}
+
+.mainContent{
+    width: 100%;
+}
+
+.postcontainer{
+    /* height: 70vh; */
+    background-color: rgba(29, 29, 29, 0.363);
+    padding-top: 5%;
+    
+}
+
+.postcontainer:nth-of-type(even){
+    color: white;
+}
+
+.postcontainer:nth-of-type(even) .contentContainer{
+    flex-direction: row-reverse;
+}
+
+.postcontainer:nth-of-type(even) button{
+    color: white;
+    border-color: white;
+    
+}
+
+.postcontainer:nth-of-type(even) button:hover{
+    color: black;
+    background-color: white;
+}
+
+.postcontainer:nth-child(odd){
+    background-color: rgb(255, 255, 255)
+}
+
+
+
+.title{
+    font-size: 2em;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    max-height: 50%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.description{
+    font-size: 1.5em;
+    text-align: justify;
+    flex-grow: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.post{
+    height: 100%;
+    width: 80%;
+    margin: 0px auto;
+    
+}
+
+.contentContainer{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: row;
+}
+
+.imgContainer{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.imgContainer img{
+    width: 80%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.textContainer{
+    width: 60%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.btnContainer{
+    height: 10vh;
+}
+
+.btnContainer button{
+    font-size: large;
+}
+
+footer{
+    background-color: white;
+    text-align: center;
+    padding: 15px 0px;
+    
+}
+
+footer p{
+    font-size: 1em;
+    color: gray;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+footer hr{
+    margin-left: 15%;
+    width: 70%;
+}
+
+#copy{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+}
+
+#contactContainer{
+    display: flex;
+    flex-direction: column;
+}
+
+.contactTitle{
+    font-size: 1.2em;
+    text-transform: uppercase;
+
+    font-weight: bold;
+    color: gray;
+}
+
+.contactDescription{
+    font-size: 1.2em;
+    
+    color: gray;
+}
+
+.contactHolder{
+    width: 50%;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.contactRow{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 25px;
+}
+
+.contactHolder:nth-child(odd){
+    text-align:end;
+}
+
+label{
+    color: gray;
+}
+
+/* input{
+    background-color: rgb(250, 250, 250) !important;
+    border-color: rgb(133, 133, 133) !important;
+} */
+
+textarea{
+    height: 25vh;
+}
+
+/* label{
+    margin-top: 12px;
+    margin-bottom: 4px !important;
+}
+
+.form-check-label{
+    margin: 0;
+} */
+
+#link{
+    margin-left: 4px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+dialog{
+    border: 1px solid gray;
+    width: 80vw;
+    height: 80vh;
+    border-radius: 10px;
+}
+
+#gdpr{
+    width: 100%;
+    height: 85%;
+    overflow: hidden;
+    overflow-y: scroll;
+    border: none;
+    padding: 5px;
+}
+
+dialog::backdrop{
+    backdrop-filter: blur(2px);
+}
+
+@media screen and (max-width: 1000px) {
+  .title{
+    font-size: 1.2em;
+  }
+
+  .description{
+    font-size: 1em;
+  }
+
+  .contactRow{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+}
+
+#contactContainer{
+    margin-bottom: 25px;
+}
+
+.contactHolder{
+    width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.contactHolder:nth-child(odd){
+    text-align:center;
+}
+
+  #navbarNav{
+    position: absolute;
+    top: 50px;
+    left: 10px;
+    padding-right: 20px;
+    width: 100%;
+  }
+
+  #navbarNav ul{
+    margin-top: 5px;
+    padding-left: 5px;
+    background-color: rgba(0, 0, 0, 0.616) !important;
+    border-radius: 5px;
+  }
+
+}
+
+#bgimageSubpage{
+    position: absolute;
+    top: 0;
+    height: 50vh;
+    width: 100%;
+    z-index: -1;
+}
+
+#bgimageSubpage img{
+    width: 100%;
+    object-fit: cover;
+    height: 50vh;
+}
+
+#startbannerSubpage{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 44vh;
+    color: white;
+
+}
+
+.container{
+    padding-top: 3%;
+    padding-left: 5vw;
+    padding-right: 5vw;
+}
+
+h2{
+    text-transform: uppercase;
+    font-weight: bold;
+    color: gray;
+    margin-bottom: 2%;
+}
+
+p{
+    font-size: 1.5em;
+    color: gray;
+}
+
+.container p:last-child{
+    margin: 0px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.418);
+}
+
+form{
+    border-bottom: 1px solid rgba(128, 128, 128, 0.418);
+    padding-bottom: 25px;
+}
+
+@media screen and (max-width: 600px) {
+
+   .contentContainer{
+    flex-direction: column;
+    align-items: center;
+   }
+
+   .postcontainer:nth-of-type(even) .contentContainer{
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .imgContainer{
+        margin-top: 5%;
+        width: 80%;
+    /* display: none; */
+    }
+
+    .textContainer{
+    width: 100%;
+    }
+
+    h1{
+    font-size: 3em;
+    }
+
+    p{
+    font-size: 1.2em;
+    color: gray;
+    }
+
+    dialog{
+        width: 375px;
+        height: 100vh;    
+    }
+
+    
+
+    dialog h3{
+        margin-top: 8px;
+        font-size: 1.2em;
+        
+    }
+
+}
+
